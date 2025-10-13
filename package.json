@@ -7,7 +7,7 @@
   "scripts": {
     "start": "node server.js" 
   },
-  "author": "",
+  "author": "David Oladipupo",
   "license": "ISC",
   "dependencies": {
     "cors": "^2.8.5",
